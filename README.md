@@ -134,7 +134,7 @@ The regular shortcut and `handy --toggle-transcription` now use built-in editing
 
 Check a few examples with your chosen model before relying on it. A model can return a fluent edit that changes a constraint or follows a command you meant to dictate.
 
-If editing fails or times out, Handy pastes the original transcript and warns you. Cancelling stops the paste. History keeps the original and any successful rewrite before your paste hook runs. Imports and retries of ordinary dictations skip automatic editing. Retrying an explicit Post Process entry uses the current editable prompt.
+If editing fails, times out, or reduces a longer request to what looks like a short answer, Handy pastes the original transcript and warns you. The short-answer check applies only to automatic edits. Cancelling stops the paste. History keeps the original and any successful rewrite before your paste hook runs. Imports and retries of ordinary dictations skip automatic editing. Retrying an explicit Post Process entry uses the current editable prompt.
 
 ### Transcription hook
 
